@@ -12,7 +12,8 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
-      { text: 'LangChain', link: '/langchain/README-课程索引' }
+      { text: 'LangChain', link: '/langchain/README-课程索引' },
+      { text: 'LangGraph', link: '/langgraph/A第一章/第1章 LangGraph快速入门' }
     ],
 
     sidebar: {
@@ -32,6 +33,22 @@ export default defineConfig({
             { text: '第7章 Guardrails 安全护栏', link: '/langchain/F第七章/第7章 Guardrails 安全护栏' },
             { text: '第8章 Runtime 运行时与Agent上下文', link: '/langchain/G第八章/第8章 Runtime运行时与Agent上下文' },
             { text: '第9章 Model Context Protocol（MCP）', link: '/langchain/H第九章/第9章 Model Context Protocol（MCP）- 模型上下文协议' }
+          ]
+        }
+      ],
+      '/langgraph/': [
+        {
+          text: 'LangGraph 教程',
+          items: [
+            { text: '第1章 LangGraph快速入门', link: '/langgraph/A第一章/第1章 LangGraph快速入门' },
+            { text: '第2章 工作模式与运行', link: '/langgraph/B第二章/第2章 LangGraph工作模式与运行' },
+            { text: '第3章 Checkpointer 短期记忆', link: '/langgraph/C第三章/第3章 Checkpointer短期记忆' },
+            { text: '第4章 Store 长期记忆', link: '/langgraph/D第四章/第4章节 Store长期记忆' },
+            { text: '第5章 容错（Fault Tolerance）', link: '/langgraph/E第五章/第5章 LangGraph 容错（Fault Tolerance）' },
+            { text: '第6章 流相关', link: '/langgraph/F第六章/第6章 LangGraph 流相关' },
+            { text: '第7章 人工介入', link: '/langgraph/G第七章/第7章 LangGraph 人工介入' },
+            { text: '第8章 子图', link: '/langgraph/H第八章/第8章 LangGraph子图' },
+            { text: '第9章 时间旅行', link: '/langgraph/I第九章/第9章 LangGraph时间旅行' }
           ]
         }
       ]
