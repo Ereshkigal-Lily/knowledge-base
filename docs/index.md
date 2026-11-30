@@ -4,7 +4,6 @@ layout: home
 hero:
   name: 知识库笔记
   text: 个人学习笔记
-  tagline: AI 大模型 · LangChain · 持续更新
   actions:
     - theme: brand
       text: LangChain 笔记
