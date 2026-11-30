@@ -1,0 +1,60 @@
+import { defineConfig } from 'vitepress'
+
+export default defineConfig({
+  // 部署到 GitHub Pages 项目站点时需改为 '/<仓库名>/'
+  base: '/knowledge-base/',
+  lang: 'zh-CN',
+  title: '知识库笔记',
+  description: '个人知识库：AI 大模型、LangChain 等学习笔记',
+  ignoreDeadLinks: true,
+  cleanUrls: true,
+
+  themeConfig: {
+    nav: [
+      { text: '首页', link: '/' },
+      { text: 'LangChain', link: '/langchain/README-课程索引' }
+    ],
+
+    sidebar: {
+      '/langchain/': [
+        {
+          text: '课程索引',
+          link: '/langchain/README-课程索引'
+        },
+        {
+          text: 'LangChain 教程',
+          items: [
+            { text: '第1章 LangChain介绍', link: '/langchain/A第一章/第1章 LangChain介绍' },
+            { text: '第2章 Models 模型', link: '/langchain/B第二章/第2章 Models 模型' },
+            { text: '第3章 Agent 智能体', link: '/langchain/C第三章/第3章 Agent智能体' },
+            { text: '第4~5章 Agent 短期记忆和长期记忆', link: '/langchain/D第四-五章/第4~5章 - Agent 短期记忆和Agent长期记忆' },
+            { text: '第6章 人机协同 Human-in-the-loop', link: '/langchain/E第六章/第6章 人机协同-Human-in-the-loop' },
+            { text: '第7章 Guardrails 安全护栏', link: '/langchain/F第七章/第7章 Guardrails 安全护栏' },
+            { text: '第8章 Runtime 运行时与Agent上下文', link: '/langchain/G第八章/第8章 Runtime运行时与Agent上下文' },
+            { text: '第9章 Model Context Protocol（MCP）', link: '/langchain/H第九章/第9章 Model Context Protocol（MCP）- 模型上下文协议' }
+          ]
+        }
+      ]
+    },
+
+    search: {
+      provider: 'local',
+      options: {
+        translations: {
+          button: { buttonText: '搜索', buttonAriaLabel: '搜索' },
+          modal: {
+            noResultsText: '没有结果',
+            resetButtonTitle: '清除查询',
+            footer: { selectText: '选择', navigateText: '切换', closeText: '关闭' }
+          }
+        }
+      }
+    },
+
+    outline: { level: [2, 3], label: '本页目录' },
+    docFooter: { prev: '上一篇', next: '下一篇' },
+    darkModeSwitchLabel: '外观',
+    sidebarMenuLabel: '菜单',
+    returnToTopLabel: '返回顶部'
+  }
+})
