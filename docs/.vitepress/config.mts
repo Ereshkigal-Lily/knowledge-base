@@ -50,6 +50,12 @@ export default defineConfig({
             { text: '第8章 子图', link: '/langgraph/H第八章/第8章 LangGraph子图' },
             { text: '第9章 时间旅行', link: '/langgraph/I第九章/第9章 LangGraph时间旅行' }
           ]
+        },
+        {
+          text: '项目实战',
+          items: [
+            { text: 'Langchain + LangGraph + MCP 智能体和工作流开发', link: '/langgraph/J项目实战/新版Langchain + LangGraph +MCP 的智能体和工作流开发/新版Langchain + LangGraph +MCP 的智能体和工作流开发' }
+          ]
         }
       ]
     },
