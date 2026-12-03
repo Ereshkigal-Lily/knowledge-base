@@ -54,7 +54,8 @@ export default defineConfig({
         {
           text: '项目实战',
           items: [
-            { text: 'Langchain + LangGraph + MCP 智能体和工作流开发', link: '/langgraph/J项目实战/新版Langchain + LangGraph +MCP 的智能体和工作流开发/新版Langchain + LangGraph +MCP 的智能体和工作流开发' }
+            { text: 'Langchain + LangGraph + MCP 智能体和工作流开发', link: '/langgraph/J项目实战/新版Langchain + LangGraph +MCP 的智能体和工作流开发/新版Langchain + LangGraph +MCP 的智能体和工作流开发' },
+            { text: 'GraphRAG + 多模态RAG + Ragas 项目开发', link: '/langgraph/K多模态RAG与RAGAS实战/GraphRAG+多模态RAG+Ragas的项目开发' }
           ]
         }
       ]
