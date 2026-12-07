@@ -18,7 +18,7 @@ Milvus 是一个开源项目，以 Apache 2.0 许可发布。大多数贡献者�
 
 Milvus 提供强大的数据建模功能，使您能够将非结构化或多模式数据组织成结构化的 Collections。它支持多种数据类型，适用于不同的属性模型，包括常见的数字和字符类型、各种向量类型、数组、集合和 JSON，为您节省了维护多个数据库系统的精力。
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/a385f2734aee4fc2bb85d0d66a5cec05.png)
+![image.png](images/img_01.png)
 
 Milvus 提供三种部署模式，涵盖各种数据规模--从本地原型到管理数百亿向量的大规模 Kubernetes 集群：
 
@@ -57,7 +57,7 @@ Milvus 支持各种类型的搜索功能，以满足不同用例的需求：
 * Reranker 模型集成 在信息检索和生成式人工智能领域，Reranker 是优化初始搜索结果顺序的重要工具。PyMilvus 也集成了几种 Rerankers 模型，以优化初始搜索返回结果的顺序。
 * LangChain 和其他人工智能工具集成 在 GenAI 时代，LangChain 等工具受到了应用程序开发人员的广泛关注。作为核心组件，Milvus 通常在此类工具中充当向量存储。
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/f375fbe38fc54290be2d13b2a797caae.png)
+![image.png](images/img_02.png)
 
 ## 2、安装Milvus
 
@@ -82,9 +82,9 @@ Milvus 部署模式的选择取决于项目的阶段和规模。Milvus 为从快
 * **Milvus Standalone**适用于中型数据集，可扩展至 1 ~ 10亿向量。
 * **Milvus Distributed 专为**大规模部署而设计，能够处理从一亿到数百亿向量的数据集。
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/e8ff2144dae74630a5991f16e5fb9f51.png)
+![image.png](images/img_03.png)
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/5db76dccfc864d6bb7a69a975f7e070b.png)
+![image.png](images/img_04.png)
 
 ### 本地运行 Milvus Lite
 
@@ -99,7 +99,7 @@ Milvus Lite是一个 Python 库，可导入到您的应用程序中。作为 Mil
 * Ubuntu >= 20.04（x86_64 和 arm64）
 * MacOS >= 11.0（苹果硅 M1/M2 和 x86_64）
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/c2d73ad2ef6141aba2036ecdc0313f37.png)
+![image.png](images/img_05.png)
 
 ```python
 # 导入必要的库
@@ -183,7 +183,7 @@ print("Delete result:", res)
 
 Milvus Standalone 是单机服务器部署。Milvus Standalone 的所有组件都打包到一个[Docker 镜像](https://milvus.io/docs/install_standalone-docker.md)中，部署起来非常方便。如果你有生产工作负载，但又不想使用 Kubernetes，那么在内存充足的单机上运行 Milvus Standalone 是一个不错的选择。此外，Milvus Standalone 通过主从复制支持高可用性。
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/b248ad40f5e6443fa9a1019ad5c473c6.png)
+![image.png](images/img_06.png)
 
 #### 安装Docker
 
@@ -329,7 +329,7 @@ pip install langchain langchain-community langchain-unstractured iPython 等等
 
 **配置HuggingFace镜像站：**[**https://hf-mirror.com/**](https://hf-mirror.com/)
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/5ceabaabf5b143ebad62432b23fd2a1a.png)
+![image.png](images/img_07.png)
 
 **1. 安装依赖**
 
@@ -397,11 +397,11 @@ HuggingFace 上的 BGE 模型是最好的开源嵌入模型之一。 BGE 模型�
 
 **BGE-Large**（智源研究院）和**GTE-Large**（阿里巴巴）是当前中文RAG领域主流的开源Embedding模型，两者的核心区别与优势如下：
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/f1957bf5530b4f6e99e15b01bc2d7996.png)
+![image.png](images/img_08.png)
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/bf36fc0f5c174c3b8e29b32487ebb31a.png)
+![image.png](images/img_09.png)
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/3f762c72890548729d7451efae7d6231.png)
+![image.png](images/img_10.png)
 
 ```
 pip install --upgrade --quiet  sentence_transformers
@@ -446,9 +446,9 @@ BM25 的核心是计算**查询（Query）**和**文档（Document）**之间的
 
 BM25 的公式比 TF-IDF 更精细，引入了可调参数（`k₁` 和 `b`），使其对不同数据集更鲁棒。
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/98ce892aadbe43a980fd707c1492a793.png)
+![image.png](images/img_11.png)
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/9f88dd1c71dc440e9e116cc91f3c0ce4.png)
+![image.png](images/img_12.png)
 
 ## 3、构建向量知识库
 
@@ -488,9 +488,9 @@ vectorstore = Milvus.from_documents(
 | `"Bounded"`    | 允许一定时间（如 5 秒）内的数据延迟，之后保证一致性。        | 可容忍短暂延迟的高吞吐场景。                 |
 | `"Eventually"` | 不保证立即一致性，最终会同步（延迟最低，性能最高）。         | 日志分析、离线计算等对实时性要求低的场景。   |
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/6549ecff773540749fd264d53d07da30.png)
+![image.png](images/img_13.png)
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/d6e5024eb2fb4317881f11b4e2c4c0cf.png)
+![image.png](images/img_14.png)
 
 # 第四章：高级RAG检索
 
@@ -504,7 +504,7 @@ ANN 搜索能找到与指定向量嵌入最相似的向量嵌入。但是，搜�
 
 如果 Collections 同时包含向量嵌入及其元数据，您可以在 ANN 搜索之前过滤元数据，以提高搜索结果的相关性。Milvus 收到携带过滤条件的搜索请求后，会将搜索范围限制在符合指定过滤条件的实体内。
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/53eadb5b607c402da73feb8c92c0b7e0.png)
+![image.png](images/img_15.png)
 
 如上图所示，搜索请求携带 `chunk like % red %` 作为过滤条件，表明 Milvus 应在 `chunk` 字段中包含 `red` 的所有实体内进行 ANN 搜索。具体来说，Milvus 会执行以下操作。
 
@@ -533,7 +533,7 @@ filter = "age > 25 and city in ['北京', '上海']"
 
 全文搜索在 Milvus Standalone 和 Milvus Distributed 中可用，但在 Milvus Lite 中不可用
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/9b640dc51c694f0296f12038a666ccd0.png)
+![image.png](images/img_16.png)
 
 要使用全文搜索，请遵循以下主要步骤。
 
@@ -590,7 +590,7 @@ client.search(
 6. 归一化：对两组 K 强结果的得分进行归一化，将得分转换为 [0,1] 之间的范围。
 7. 选择适当的 Rerankers 策略，对两组 Top-K 结果进行合并和重排，最终返回一组 Top-K 结果。
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/1783805afaf74f2ea01bce61e173f355.png)
+![image.png](images/img_17.png)
 
 ## 5、重新排名
 
@@ -623,7 +623,7 @@ RRF 允许在不指定明确权重的情况下平衡各领域的影响。在最�
 
 在RRF（Reciprocal Rank Fusion）算法中**，参数 `k`是平滑因子**，用于控制排名对最终得分的影响程度。以下是 `k=60`和 `k=100`的核心区别：
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/b4183de37ab947d6b71fa971f8bf5b7b.png)
+![image.png](images/img_18.png)
 
 ### **示例说明**
 
@@ -691,7 +691,7 @@ Corrective RAG 是 RAG（检索增强生成）的改进范式，通过引入 **�
 | **反馈信号**   | 无或人工反馈               | 自动化验证（如事实核查、逻辑验证） |
 | **输出可靠性** | 易受检索噪声或LLM幻觉影响  | 通过多次迭代降低错误率             |
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/c20e2a5a5bbb41ac90498e4b527c99fc.png)
+![image.png](images/img_19.png)
 
 ## 2、**Adaptive RAG（自适应RAG）**
 
@@ -710,6 +710,6 @@ Adaptive RAG 是一种动态调整检索和生成策略的 RAG 增强范式，�
 | **反馈信号**   | 无或人工反馈               | 自动化验证（如事实核查、逻辑验证） |
 | **输出可靠性** | 易受检索噪声或LLM幻觉影响  | 通过多次迭代降低错误率             |
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/718727c8ef2645e883f3f15e7f2e1588.png)
+![image.png](images/img_20.png)
 
-![image.png](https://fynotefile.oss-cn-zhangjiakou.aliyuncs.com/fynote/fyfile/482/1743226490023/c7169daf7f0944959fc2d216552e53c0.png)
+![image.png](images/img_21.png)
