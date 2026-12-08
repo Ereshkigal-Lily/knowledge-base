@@ -57,7 +57,7 @@ export default defineConfig({
             { text: 'Langchain + LangGraph + MCP 智能体和工作流开发', link: '/langgraph/J项目实战/新版Langchain + LangGraph +MCP 的智能体和工作流开发/新版Langchain + LangGraph +MCP 的智能体和工作流开发' },
             { text: 'GraphRAG + 多模态RAG + Ragas 项目开发', link: '/langgraph/K多模态RAG与RAGAS实战/GraphRAG+多模态RAG+Ragas的项目开发' },
             { text: 'RAG + LangGraph + Milvus 企业知识库', link: '/langgraph/L项目实战-RAG企业知识库/RAG+LangGraph+Milvus' },
-            { text: '携程 AI 智能助手项目（PPT）', link: '/files/携程智能助手项目.pptx' }
+            { text: '携程 AI 智能助手项目（PPT）', link: '/files/携程智能助手项目.pdf' }
           ]
         }
       ]
