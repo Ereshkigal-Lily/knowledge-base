@@ -13,7 +13,8 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: 'LangChain', link: '/langchain/README-课程索引' },
-      { text: 'LangGraph', link: '/langgraph/A第一章/第1章 LangGraph快速入门' }
+      { text: 'LangGraph', link: '/langgraph/A第一章/第1章 LangGraph快速入门' },
+      { text: 'RAG', link: '/rag/RAG课件/Rag课件' }
     ],
 
     sidebar: {
@@ -57,16 +58,23 @@ export default defineConfig({
             { text: 'Langchain + LangGraph + MCP 智能体和工作流开发', link: '/langgraph/J项目实战/新版Langchain + LangGraph +MCP 的智能体和工作流开发/新版Langchain + LangGraph +MCP 的智能体和工作流开发' },
             { text: 'GraphRAG + 多模态RAG + Ragas 项目开发', link: '/langgraph/K多模态RAG与RAGAS实战/GraphRAG+多模态RAG+Ragas的项目开发' },
             { text: 'RAG + LangGraph + Milvus 企业知识库', link: '/langgraph/L项目实战-RAG企业知识库/RAG+LangGraph+Milvus' },
-            { text: '携程 AI 智能助手项目', link: '/langgraph/M项目实战-携程AI智能助手' },
-            { text: 'RAG 课件', link: '/langgraph/N项目实战-RAG课件/Rag课件' }
+            { text: '携程 AI 智能助手项目', link: '/langgraph/M项目实战-携程AI智能助手' }
+          ]
+        }
+      ],
+      '/rag/': [
+        {
+          text: 'RAG 课件',
+          items: [
+            { text: 'RAG 课件', link: '/rag/RAG课件/Rag课件' }
           ]
         },
         {
           text: '专题笔记',
           items: [
-            { text: '多模态 RAG 的流程', link: '/langgraph/O专题笔记/多模态RAG的流程' },
-            { text: 'Hybrid Fusion', link: '/langgraph/O专题笔记/Hybrid Fusion' },
-            { text: 'SemanticChunker 的理解', link: '/langgraph/O专题笔记/SemanticChunker的理解' }
+            { text: '多模态 RAG 的流程', link: '/rag/专题笔记/多模态RAG的流程' },
+            { text: 'Hybrid Fusion', link: '/rag/专题笔记/Hybrid Fusion' },
+            { text: 'SemanticChunker 的理解', link: '/rag/专题笔记/SemanticChunker的理解' }
           ]
         }
       ]
