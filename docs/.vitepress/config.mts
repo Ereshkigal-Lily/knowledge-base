@@ -60,6 +60,14 @@ export default defineConfig({
             { text: '携程 AI 智能助手项目', link: '/langgraph/M项目实战-携程AI智能助手' },
             { text: 'RAG 课件', link: '/langgraph/N项目实战-RAG课件/Rag课件' }
           ]
+        },
+        {
+          text: '专题笔记',
+          items: [
+            { text: '多模态 RAG 的流程', link: '/langgraph/O专题笔记/多模态RAG的流程' },
+            { text: 'Hybrid Fusion', link: '/langgraph/O专题笔记/Hybrid Fusion' },
+            { text: 'SemanticChunker 的理解', link: '/langgraph/O专题笔记/SemanticChunker的理解' }
+          ]
         }
       ]
     },
