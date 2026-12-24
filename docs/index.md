@@ -6,8 +6,7 @@ hero:
   text: 个人学习笔记
   actions:
     - theme: brand
-      text: LangChain 笔记
-      link: /langchain/README-课程索引
+      text: Xtreme笔记
 ---
 
 <div class="ainote-wrap">
