@@ -27,6 +27,12 @@ layout: page
       <div class="acard-desc">RAG 系统课件、多模态 RAG 流程、Hybrid Fusion 混合检索与 SemanticChunker 语义分块。</div>
       <div class="acard-link">开始阅读 →</div>
     </a>
+    <a class="acard" href="/knowledge-base/agent-loop/">
+      <div class="acard-icon">🤖</div>
+      <div class="acard-title">Agent Loop &amp; Loop Engineering</div>
+      <div class="acard-desc">Agent 循环机制与循环工程：ReAct 循环、工具调用、上下文管理与多轮迭代的设计与优化。</div>
+      <div class="acard-link">开始阅读 →</div>
+    </a>
   </div>
 </div>
 
