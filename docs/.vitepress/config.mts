@@ -12,9 +12,14 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: '首页', link: '/' },
-      { text: 'LangChain', link: '/langchain/README-课程索引' },
-      { text: 'LangGraph', link: '/langgraph/A第一章/第1章 LangGraph快速入门' },
-      { text: 'RAG', link: '/rag/RAG课件/Rag课件' }
+      {
+        text: 'AiNote',
+        items: [
+          { text: 'LangChain', link: '/langchain/README-课程索引' },
+          { text: 'LangGraph', link: '/langgraph/A第一章/第1章 LangGraph快速入门' },
+          { text: 'RAG', link: '/rag/RAG课件/Rag课件' }
+        ]
+      }
     ],
 
     sidebar: {
