@@ -18,7 +18,8 @@ export default defineConfig({
           { text: 'LangChain', link: '/langchain/README-课程索引' },
           { text: 'LangGraph', link: '/langgraph/A第一章/第1章 LangGraph快速入门' },
           { text: 'RAG', link: '/rag/RAG课件/Rag课件' },
-          { text: 'Agent Loop & Loop Engineering', link: '/agent-loop/' }
+          { text: 'Agent Loop & Loop Engineering', link: '/agent-loop/' },
+          { text: 'DeepAgent 和 Skills 解析', link: '/deepagent-skills/' }
         ]
       }
     ],

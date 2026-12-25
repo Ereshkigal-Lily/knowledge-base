@@ -33,6 +33,12 @@ layout: page
       <div class="acard-desc">Agent 循环机制与循环工程：ReAct 循环、工具调用、上下文管理与多轮迭代的设计与优化。</div>
       <div class="acard-link">开始阅读 →</div>
     </a>
+    <a class="acard" href="/knowledge-base/deepagent-skills/">
+      <div class="acard-icon">🧩</div>
+      <div class="acard-title">DeepAgent 和 Skills 解析</div>
+      <div class="acard-desc">从 Agent 到手撕 OpenClaw 的企业实战：DeepAgent 架构、Skills 技能机制与 Agent 工程化落地。</div>
+      <div class="acard-link">开始阅读 →</div>
+    </a>
   </div>
 </div>
 
