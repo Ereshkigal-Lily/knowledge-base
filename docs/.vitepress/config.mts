@@ -71,11 +71,12 @@ export default defineConfig({
       ],
       '/deepagent-skills/': [
         {
-          text: 'DeepAgent 和 Skills 解析',
-          items: [
-            { text: '从Agent到手撕OpenClaw的企业实战', link: '/deepagent-skills/' },
-            { text: '基于Harness Engineering架构的企业实战项目', link: '/deepagent-skills/harness/' }
-          ]
+          text: '从Agent到手撕OpenClaw的企业实战',
+          link: '/deepagent-skills/'
+        },
+        {
+          text: '基于Harness Engineering架构的企业实战项目',
+          link: '/deepagent-skills/harness/'
         }
       ],
       '/rag/': [

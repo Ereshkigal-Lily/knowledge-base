@@ -1,23 +1,5 @@
 # 从Agent到手撕OpenClaw的企业实战
 
-<div class="doc-nav">
-  📎 延伸阅读：<a href="/knowledge-base/deepagent-skills/harness/">基于 Harness Engineering 架构的企业实战项目 →</a>
-</div>
-
-<style>
-.doc-nav {
-  background: var(--vp-c-bg-soft);
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 10px;
-  padding: 12px 16px;
-  margin: 8px 0 24px;
-  font-size: 14px;
-  color: var(--vp-c-text-2);
-}
-.doc-nav a { color: var(--vp-c-brand-1); font-weight: 600; text-decoration: none; }
-.doc-nav a:hover { text-decoration: none; }
-</style>
-
 ![82796f6988abca64cbaddb2ac3ed3a9c\.png](图片和附件/82796f6988abca64cbaddb2ac3ed3a9c%201.png)
 
 # 讲师：肖斌，发表过超过20000分钟AI大模型课程
